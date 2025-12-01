@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TheEssentialHome - Home Decor Inspiration & Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- <meta http-equiv="Content-Security-Policy" content="default-src data: blob: &#039;self&#039;; font-src &#039;self&#039; *.googleapis.com *.gstatic.com *.jsdelivr.net; img-src &#039;self&#039; data: blob: *.yandex.com *.doubleclick.net; connect-src &#039;self&#039; &#039;unsafe-eval&#039; *.google-analytics.com *.yandex.ru *.yandex.com ; frame-src &#039;self&#039; *.facebook.com *.youtube.com *.googleadservices.com *.googleapis.com *.google.com *.doubleclick.net *.twitter.com *.yandex.com *.cloudflare.com; worker-src &#039;self&#039;; object-src &#039;none&#039;; style-src &#039;self&#039; &#039;unsafe-eval&#039; &#039;unsafe-inline&#039; *.googleapis.com *.twitter.com *.yandex.com *.cloudflare.com; script-src &#039;self&#039; &#039;unsafe-eval&#039; &#039;unsafe-inline&#039; *.googleapis.com *.google.com *.googletagmanager.com *.doubleclick.net *.googleadservices.com *.jsdelivr.net *.twitter.com *.yandex.com *.cloudflare.com;"> -->
+    <!-- <meta http-equiv="Content-Security-Policy" content="default-src data: blob: &#039;self&#039; font-src &#039;self&#039; data: *.googleapis.com *.gstatic.com *.jsdelivr.net *.cloudflare.com; img-src &#039;self&#039; data: blob: *.yandex.com *.doubleclick.net; connect-src &#039;self&#039; &#039;unsafe-eval&#039; *.google-analytics.com *.yandex.ru *.yandex.com; frame-src &#039;self&#039; *.facebook.com *.youtube.com *.googleadservices.com *.googleapis.com *.google.com *.doubleclick.net *.twitter.com *.yandex.com *.cloudflare.com; worker-src &#039;self&#039; object-src &#039;none&#039; style-src &#039;self&#039; &#039;unsafe-eval&#039; &#039;unsafe-inline&#039; *.googleapis.com *.twitter.com *.yandex.com *.cloudflare.com; script-src &#039;self&#039; &#039;unsafe-eval&#039; &#039;unsafe-inline&#039; *.googleapis.com *.google.com *.googletagmanager.com *.doubleclick.net *.googleadservices.com *.jsdelivr.net *.twitter.com *.yandex.com *.cloudflare.com;"> -->
+
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob: 'unsafe-inline' 'unsafe-eval';">
+
+  
+
+    <style>
+        /* CSS Variables for Color Scheme */
+        :root {
+            --midnight-navy: #003049;
+            --deep-jungle-green: #005f73;
+            --persian-green: #0a9396;
+            --middle-blue-green: #94d2bd;
+            --light-sand-gold: #e9d8a6;
+            --white: #ffffff;
+            --light-gray: #f5f5f5;
+            --dark-gray: #333333;
+        }
+
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--light-gray);
+            color: var(--dark-gray);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        h1, h2, h3, h4 {
+            color: var(--midnight-navy);
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: var(--persian-green);
+        }
+
+        h3 {
+            font-size: 1.8rem;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--deep-jungle-green);
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--persian-green);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--persian-green);
+            color: var(--white);
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: var(--deep-jungle-green);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--persian-green);
+            color: var(--persian-green);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--persian-green);
+            color: var(--white);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2::after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--midnight-navy);
+        }
+
+        .logo span {
+            color: var(--persian-green);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            color: var(--midnight-navy);
+            font-weight: 500;
+            position: relative;
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--persian-green);
+            transition: width 0.3s ease;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--midnight-navy);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 48, 73, 0.8), rgba(0, 95, 115, 0.8)), url('assets/images/bathroom-decor.jpg') no-repeat center center/cover;
+            color: var(--white);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        /* Features Section */
+        .features {
+            background-color: var(--white);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background-color: var(--light-gray);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--persian-green);
+            margin-bottom: 20px;
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-img {
+            height: 200px;
+            background-color: var(--middle-blue-green);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.5rem;
+        }
+
+        .service-content {
+            padding: 20px;
+        }
+
+        /* Blog Section */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .blog-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .blog-img {
+            height: 200px;
+            background-color: var(--light-sand-gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--dark-gray);
+        }
+
+        .blog-content {
+            padding: 20px;
+        }
+
+        .blog-meta {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+            color: var(--deep-jungle-green);
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            background-color: var(--white);
+        }
+
+        .testimonials-slider {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .testimonial {
+            background-color: var(--light-gray);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            margin: 0 20px;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--midnight-navy);
+        }
+
+        /* Newsletter Section */
+        .newsletter {
+            background-color: var(--midnight-navy);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .newsletter h2 {
+            color: var(--white);
+        }
+
+        .newsletter h2::after {
+            background-color: var(--light-sand-gold);
+        }
+
+        .newsletter-form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 4px 0 0 4px;
+            font-size: 1rem;
+        }
+
+        .newsletter-form button {
+            background-color: var(--persian-green);
+            color: var(--white);
+            border: none;
+            padding: 0 25px;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .newsletter-form button:hover {
+            background-color: var(--deep-jungle-green);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--midnight-navy);
+            color: var(--white);
+            padding: 60px 0 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h3 {
+            color: var(--white);
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul li a {
+            color: var(--middle-blue-green);
+        }
+
+        .footer-col ul li a:hover {
+            color: var(--light-sand-gold);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--white);
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background-color: var(--persian-green);
+            transform: translateY(-5px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: var(--middle-blue-green);
+        }
+
+        /* Page Styles */
+        .page-header {
+            background-color: var(--midnight-navy);
+            color: var(--white);
+            padding: 120px 0 60px;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            color: var(--white);
+        }
+
+        .page-content {
+            background-color: var(--white);
+            padding: 60px 0;
+        }
+
+        /* About Page */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-img {
+            height: 400px;
+            background-color: var(--light-sand-gold);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--dark-gray);
+        }
+
+        /* Services Page */
+        .services-page .service-detail {
+            margin-bottom: 50px;
+        }
+
+        .service-detail-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .service-detail-img {
+            height: 300px;
+            background-color: var(--middle-blue-green);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+        }
+
+        /* Blog Page */
+        .blog-page .blog-card {
+            margin-bottom: 30px;
+        }
+
+        /* Contact Page */
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info {
+            margin-bottom: 30px;
+        }
+
+        .contact-info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+
+        .contact-info-icon {
+            font-size: 1.2rem;
+            color: var(--persian-green);
+            margin-right: 15px;
+            margin-top: 5px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+
+        .contact-form textarea {
+            height: 150px;
+            resize: vertical;
+        }
+
+        /* Privacy Policy & Terms Pages */
+        .legal-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .legal-content h2 {
+            margin-top: 30px;
+        }
+
+        .legal-content h3 {
+            margin-top: 20px;
+            font-size: 1.3rem;
+        }
+
+        .legal-content ul {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        /* Cookie Popup */
+        .cookie-popup {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90%;
+            max-width: 500px;
+            background-color: var(--white);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+            z-index: 1001;
+            display: none;
+        }
+
+        .cookie-popup.active {
+            display: block;
+            animation: slideUp 0.5s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translate(-50%, 20px);
+            }
+            to {
+                opacity: 1;
+                transform: translate(-50%, 0);
+            }
+        }
+
+        .cookie-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+        }
+
+        .cookie-text {
+            flex: 1;
+        }
+
+        .cookie-buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        /* Page Transitions */
+        .page {
+            display: none;
+        }
+
+        .page.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            .about-content,
+            .service-detail-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+
+            .about-img,
+            .service-detail-img {
+                height: 300px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            nav ul {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: var(--white);
+                flex-direction: column;
+                align-items: center;
+                padding: 20px 0;
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+                transform: translateY(-100%);
+                opacity: 0;
+                transition: all 0.3s ease;
+                z-index: 999;
+            }
+
+            nav ul.active {
+                transform: translateY(0);
+                opacity: 1;
+            }
+
+            nav ul li {
+                margin: 15px 0;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .newsletter-form {
+                flex-direction: column;
+            }
+
+            .newsletter-form input {
+                border-radius: 4px;
+                margin-bottom: 10px;
+            }
+
+            .newsletter-form button {
+                border-radius: 4px;
+                padding: 12px;
+            }
+
+            .cookie-content {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 576px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+
+            .hero {
+                height: 80vh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Cookie Popup -->
+    <div class="cookie-popup" id="cookiePopup">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <p>We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies.</p>
+            </div>
+            <div class="cookie-buttons">
+                <button class="btn" id="acceptCookies">Accept</button>
+                <button class="btn btn-outline" id="declineCookies">Decline</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo" data-page="home">TheEssential<span>Home</span></a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul id="mainNav">
+                    <li><a href="#" data-page="home">Home</a></li>
+                    <li><a href="#" data-page="about">About</a></li>
+                    <li><a href="#" data-page="services">Services</a></li>
+                    <li><a href="#" data-page="blog">Blog</a></li>
+                    <li><a href="#" data-page="contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <div class="page active" id="home">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>Transform Your Space Into a Sanctuary</h1>
+                <p>Discover inspiring home decor ideas and professional design services to create the home of your dreams.</p>
+                <a href="#" class="btn" data-page="services">Our Services</a>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Why Choose TheEssentialHome</h2>
+                    <p>We combine creativity, expertise, and quality to transform your living spaces.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Creative Designs</h3>
+                        <p>Our team of designers creates unique, personalized spaces that reflect your style and personality.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3>Quality Assurance</h3>
+                        <p>We use only the highest quality materials and work with trusted partners to ensure lasting results.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Personalized Service</h3>
+                        <p>From initial consultation to final installation, we provide dedicated support throughout your project.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Preview Section -->
+        <section class="services">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Services</h2>
+                    <p>Comprehensive home decor solutions tailored to your needs.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-img">
+                            <img src="assets/images/bathroom-decor1.jpg" alt="image1">
+                        </div>
+                        <div class="service-content">
+                            <h3>Interior Design</h3>
+                            <p>Transform your space with our expert interior design services, creating functional and beautiful environments.</p>
+                            <a href="#" class="btn btn-outline" data-page="services">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-img">
+                            <img src="assets/images/bathroom-decor2.jpg" alt="image1">
+                        </div>
+                        <div class="service-content">
+                            <h3>Home Staging</h3>
+                            <p>Prepare your home for sale with our professional staging services that highlight its best features.</p>
+                            <a href="#" class="btn btn-outline" data-page="services">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-img">
+                            <img src="assets/images/bathroom-decor3.jpg" style="width: 400px; height: 700px;" alt="image1">
+                        </div>
+                        <div class="service-content">
+                            <h3>Design Consultation</h3>
+                            <p>Get expert advice on your home decor projects with our personalized consultation services.</p>
+                            <a href="#" class="btn btn-outline" data-page="services">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Preview Section -->
+        <section class="blog">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Latest From Our Blog</h2>
+                    <p>Get inspired with our home decor tips and trends.</p>
+                </div>
+                <div class="blog-grid">
+                    <div class="blog-card">
+                        <div class="blog-img">
+                            <img src="assets/images/bathroom-decor4.jpg" style="width: 400px; height: 200px;" alt="image1">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> May 15, 2023</span>
+                                <span><i class="far fa-comment"></i> 12 Comments</span>
+                            </div>
+                            <h3>Refreshing Your Home for Spring</h3>
+                            <p>Discover simple ways to bring the freshness of spring into your home with these decor ideas.</p>
+                            <a href="#" class="btn btn-outline" data-page="blog">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-img">
+                            <img src="assets/images/bathroom-decor5.jpg" style="width: 400px; height: 200px;" alt="image1">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> April 28, 2023</span>
+                                <span><i class="far fa-comment"></i> 8 Comments</span>
+                            </div>
+                            <h3>Maximizing Small Spaces</h3>
+                            <p>Learn how to make the most of limited space with smart storage and design solutions.</p>
+                            <a href="#" class="btn btn-outline" data-page="blog">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-img">
+                            <img src="assets/images/bedroom-4.jpg" style="width: 400px; height: 200px;" alt="image1">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> April 10, 2023</span>
+                                <span><i class="far fa-comment"></i> 15 Comments</span>
+                            </div>
+                            <h3>2023 Color Trends for Home Decor</h3>
+                            <p>Explore the color palettes that are shaping interior design this year.</p>
+                            <a href="#" class="btn btn-outline" data-page="blog">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <div class="container">
+                <div class="section-title">
+                    <h2>What Our Clients Say</h2>
+                    <p>Hear from homeowners who transformed their spaces with us.</p>
+                </div>
+                <div class="testimonials-slider">
+                    <div class="testimonial">
+                        <p class="testimonial-text">"TheEssentialHome completely transformed our living room. Their attention to detail and creative vision exceeded our expectations. We couldn't be happier with the results!"</p>
+                        <p class="testimonial-author">- Sarah Johnson</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Stay Inspired</h2>
+                    <p>Subscribe to our newsletter for the latest home decor trends and tips.</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Page -->
+    <div class="page" id="about">
+        <section class="page-header">
+            <div class="container">
+                <h1>About TheEssentialHome</h1>
+                <p>Learn more about our mission, vision, and the team behind our success.</p>
+            </div>
+        </section>
+
+        <section class="page-content">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>Our Story</h2>
+                        <p>Founded in 2015, TheEssentialHome began with a simple mission: to help people create beautiful, functional living spaces that reflect their personalities and enhance their quality of life.</p>
+                        <p>What started as a small interior design consultancy has grown into a comprehensive home decor service, offering everything from full-scale interior design to personalized consultations and home staging.</p>
+                        <p>Our team of experienced designers and decorators brings together diverse perspectives and expertise to deliver exceptional results for every client.</p>
+                        <a href="#" class="btn" data-page="contact">Get in Touch</a>
+                    </div>
+                    <div class="about-img">
+                        <img src="assets/images/architects.jpg" style="width: 600px; height: 500px;" alt="tema_image">
+                    </div>
+                </div>
+
+                <div class="section-title" style="margin-top: 80px;">
+                    <h2>Our Values</h2>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Innovation</h3>
+                        <p>We stay at the forefront of design trends and techniques, bringing fresh ideas to every project.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Collaboration</h3>
+                        <p>We work closely with our clients to ensure their vision is realized in every detail.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Sustainability</h3>
+                        <p>We prioritize eco-friendly materials and practices in our designs whenever possible.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Services Page -->
+    <div class="page" id="services">
+        <section class="page-header">
+            <div class="container">
+                <h1>Our Services</h1>
+                <p>Comprehensive home decor solutions tailored to your needs.</p>
+            </div>
+        </section>
+
+        <section class="page-content services-page">
+            <div class="container">
+                <div class="service-detail">
+                    <div class="service-detail-content">
+                        <div class="service-detail-text">
+                            <h2>Interior Design</h2>
+                            <p>Our full-service interior design transforms your space into a functional and beautiful environment that reflects your personality and lifestyle.</p>
+                            <p>We handle everything from concept development and space planning to furniture selection and installation, ensuring a seamless process from start to finish.</p>
+                            <ul>
+                                <li>Space planning and layout design</li>
+                                <li>Furniture and accessory selection</li>
+                                <li>Color scheme and material selection</li>
+                                <li>Lighting design</li>
+                                <li>Project management</li>
+                            </ul>
+                            <a href="#" class="btn" data-page="contact">Schedule Consultation</a>
+                        </div>
+                        <div class="service-detail-img">
+                            <img src="assets/images/bathroom-decor5.jpg" style="width: 600px; height: 350px;" alt="tema_image">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-detail">
+                    <div class="service-detail-content">
+                        <div class="service-detail-img">
+                            <img src="assets/images/bedroom-4.jpg" style="width: 600px; height: 350px;" alt="tema_image">
+                        </div>
+                        <div class="service-detail-text">
+                            <h2>Home Staging</h2>
+                            <p>Prepare your home for sale with our professional staging services that highlight its best features and appeal to potential buyers.</p>
+                            <p>We strategically arrange furniture, accessories, and decor to showcase your home's potential and help it sell faster and for a better price.</p>
+                            <ul>
+                                <li>Furniture rental and placement</li>
+                                <li>Decluttering and depersonalizing</li>
+                                <li>Accessory styling</li>
+                                <li>Curb appeal enhancement</li>
+                                <li>Virtual staging options</li>
+                            </ul>
+                            <a href="#" class="btn" data-page="contact">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-detail">
+                    <div class="service-detail-content">
+                        <div class="service-detail-text">
+                            <h2>Design Consultation</h2>
+                            <p>Get expert advice on your home decor projects with our personalized consultation services.</p>
+                            <p>Whether you need guidance on a specific room or overall design direction, our consultations provide actionable ideas and solutions tailored to your space and budget.</p>
+                            <ul>
+                                <li>In-home or virtual consultations</li>
+                                <li>Color and material recommendations</li>
+                                <li>Furniture layout advice</li>
+                                <li>Accessory and styling tips</li>
+                                <li>Follow-up resources</li>
+                            </ul>
+                            <a href="#" class="btn" data-page="contact">Book Consultation</a>
+                        </div>
+                        <div class="service-detail-img">
+                            <img src="assets/images/bedroom-5.jpg" style="width: 600px; height: 350px;" alt="tema_image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Blog Page -->
+    <div class="page" id="blog">
+        <section class="page-header">
+            <div class="container">
+                <h1>Our Blog</h1>
+                <p>Home decor inspiration, tips, and trends from our experts.</p>
+            </div>
+        </section>
+
+        <section class="page-content blog-page">
+            <div class="container">
+                <div class="blog-grid">
+                    <div class="blog-card">
+                        <div class="blog-img">
+                            <img src="assets/images/bedroom-4.jpg" style="width: 400px; height: 200px;" alt="image1">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> May 15, 2023</span>
+                                <span><i class="far fa-comment"></i> 12 Comments</span>
+                            </div>
+                            <h3>Refreshing Your Home for Spring</h3>
+                            <p>Discover simple ways to bring the freshness of spring into your home with these decor ideas. From lightening up your color palette to incorporating natural elements, we'll show you how to welcome the new season in style.</p>
+                            <a href="#" class="btn btn-outline">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-img">
+                            <img src="assets/images/bedroom-lighting.jpg" style="width: 400px; height: 200px;" alt="image1">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> April 28, 2023</span>
+                                <span><i class="far fa-comment"></i> 8 Comments</span>
+                            </div>
+                            <h3>Maximizing Small Spaces</h3>
+                            <p>Learn how to make the most of limited space with smart storage and design solutions. We share our favorite tricks for creating the illusion of more space while maintaining style and functionality.</p>
+                            <a href="#" class="btn btn-outline">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-img">
+                            <img src="assets/images/bedroom-lightings.jpg" style="width: 400px; height: 200px;" alt="image1">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> April 10, 2023</span>
+                                <span><i class="far fa-comment"></i> 15 Comments</span>
+                            </div>
+                            <h3>2023 Color Trends for Home Decor</h3>
+                            <p>Explore the color palettes that are shaping interior design this year. From earthy neutrals to bold accents, discover which colors are making waves and how to incorporate them into your home.</p>
+                            <a href="#" class="btn btn-outline">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-img">
+                            <img src="assets/images/bedroom-sofa.jpg" style="width: 400px; height: 200px;" alt="image1">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> March 22, 2023</span>
+                                <span><i class="far fa-comment"></i> 6 Comments</span>
+                            </div>
+                            <h3>Eco-Friendly Home Decor Ideas</h3>
+                            <p>Create a beautiful home while minimizing your environmental impact. We share sustainable materials, upcycling ideas, and eco-conscious brands that align with your values.</p>
+                            <a href="#" class="btn btn-outline">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-img">
+                            <img src="assets/images/bedroom-side-light.jpg" style="width: 400px; height: 200px;" alt="image1">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> March 5, 2023</span>
+                                <span><i class="far fa-comment"></i> 10 Comments</span>
+                            </div>
+                            <h3>The Importance of Lighting in Home Design</h3>
+                            <p>Lighting can make or break a space. Learn how to layer different types of lighting to create ambiance, highlight features, and improve functionality in every room of your home.</p>
+                            <a href="#" class="btn btn-outline">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-img">
+                            <img src="assets/images/living-room-sofa.jpg" style="width: 400px; height: 200px;" alt="image1">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="far fa-calendar"></i> February 18, 2023</span>
+                                <span><i class="far fa-comment"></i> 14 Comments</span>
+                            </div>
+                            <h3>Budget-Friendly Room Makeovers</h3>
+                            <p>You don't need a big budget to transform your space. Discover our favorite cost-effective updates that deliver maximum impact, from paint tricks to strategic accessory swaps.</p>
+                            <a href="#" class="btn btn-outline">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Contact Page -->
+    <div class="page" id="contact">
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>Get in touch to discuss your home decor project or ask any questions.</p>
+            </div>
+        </section>
+
+        <section class="page-content">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h2>Get In Touch</h2>
+                        <p>We'd love to hear from you. Whether you're ready to start a project or just have questions, our team is here to help.</p>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h3>Our Office</h3>
+                                <p>123 Design Street, Creative City, CC 12345</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h3>Phone</h3>
+                                <p>(123) 456-7890</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3>Email</h3>
+                                <p>info@theessentialhome.site</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h3>Business Hours</h3>
+                                <p>Monday - Friday: 9am - 6pm</p>
+                                <p>Saturday: 10am - 4pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container">
+                        <h2>Send Us a Message</h2>
+                        <form class="contact-form" id="contactForm">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                            <input type="text" placeholder="Subject">
+                            <textarea placeholder="Your Message" required></textarea>
+                            <button type="submit" class="btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Privacy Policy Page -->
+    <div class="page" id="privacy">
+        <section class="page-header">
+            <div class="container">
+                <h1>Privacy Policy</h1>
+                <p>How we collect, use, and protect your personal information.</p>
+            </div>
+        </section>
+
+        <section class="page-content">
+            <div class="container">
+                <div class="legal-content">
+                    <h2>Introduction</h2>
+                    <p>At TheEssentialHome, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, and safeguard your data when you visit our website or use our services.</p>
+                    
+                    <h2>Information We Collect</h2>
+                    <p>We may collect the following types of information:</p>
+                    <ul>
+                        <li>Personal identification information (Name, email address, phone number, etc.)</li>
+                        <li>Technical data (IP address, browser type, operating system, etc.)</li>
+                        <li>Usage data (pages visited, time spent on site, etc.)</li>
+                        <li>Cookies and similar tracking technologies</li>
+                    </ul>
+                    
+                    <h2>How We Use Your Information</h2>
+                    <p>We use the information we collect for various purposes, including:</p>
+                    <ul>
+                        <li>To provide and maintain our services</li>
+                        <li>To notify you about changes to our services</li>
+                        <li>To allow you to participate in interactive features of our website</li>
+                        <li>To provide customer support</li>
+                        <li>To gather analysis or valuable information so that we can improve our services</li>
+                        <li>To monitor the usage of our website</li>
+                        <li>To detect, prevent and address technical issues</li>
+                    </ul>
+                    
+                    <h2>Data Security</h2>
+                    <p>We implement appropriate security measures to protect your personal information from unauthorized access, alteration, disclosure, or destruction.</p>
+                    
+                    <h2>Your Rights</h2>
+                    <p>You have the right to:</p>
+                    <ul>
+                        <li>Access the personal information we hold about you</li>
+                        <li>Request correction of any inaccurate information</li>
+                        <li>Request deletion of your personal information</li>
+                        <li>Object to processing of your personal information</li>
+                        <li>Request transfer of your personal information</li>
+                        <li>Withdraw consent at any time</li>
+                    </ul>
+                    
+                    <h2>Contact Us</h2>
+                    <p>If you have any questions about this Privacy Policy, please contact us at privacy@theessentialhome.site.</p>
+                    
+                    <p><em>Last updated: May 2023</em></p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Terms & Conditions Page -->
+    <div class="page" id="terms">
+        <section class="page-header">
+            <div class="container">
+                <h1>Terms & Conditions</h1>
+                <p>Please read these terms carefully before using our website.</p>
+            </div>
+        </section>
+
+        <section class="page-content">
+            <div class="container">
+                <div class="legal-content">
+                    <h2>Introduction</h2>
+                    <p>These Terms and Conditions govern your use of TheEssentialHome website and services. By accessing or using our website, you agree to be bound by these Terms.</p>
+                    
+                    <h2>Intellectual Property</h2>
+                    <p>The content, layout, design, data, and graphics on this website are protected by intellectual property laws and are owned by TheEssentialHome unless otherwise stated.</p>
+                    
+                    <h2>Use License</h2>
+                    <p>Permission is granted to temporarily view the materials on TheEssentialHome's website for personal, non-commercial use only. This is the grant of a license, not a transfer of title.</p>
+                    
+                    <h2>Services</h2>
+                    <p>Our website provides information about our home decor services. We reserve the right to modify, suspend, or discontinue any service at any time without notice.</p>
+                    
+                    <h2>User Accounts</h2>
+                    <p>If you create an account on our website, you are responsible for maintaining the confidentiality of your account and password and for restricting access to your computer.</p>
+                    
+                    <h2>Limitations of Liability</h2>
+                    <p>TheEssentialHome will not be held liable for any damages arising from the use or inability to use the materials on our website, even if we have been notified of the possibility of such damage.</p>
+                    
+                    <h2>Accuracy of Materials</h2>
+                    <p>The materials appearing on our website could include technical, typographical, or photographic errors. We do not warrant that any of the materials on our website are accurate, complete, or current.</p>
+                    
+                    <h2>Links to Other Websites</h2>
+                    <p>Our website may contain links to third-party websites that are not owned or controlled by TheEssentialHome. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party websites.</p>
+                    
+                    <h2>Modifications</h2>
+                    <p>We may revise these Terms at any time without notice. By using this website, you are agreeing to be bound by the then-current version of these Terms.</p>
+                    
+                    <h2>Governing Law</h2>
+                    <p>These Terms are governed by and construed in accordance with the laws of the state where TheEssentialHome is registered, and you irrevocably submit to the exclusive jurisdiction of the courts in that location.</p>
+                    
+                    <p><em>Last updated: May 2023</em></p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>TheEssentialHome</h3>
+                    <p>Transforming spaces into beautiful, functional homes through expert design and decor services.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#" data-page="home">Home</a></li>
+                        <li><a href="#" data-page="about">About</a></li>
+                        <li><a href="#" data-page="services">Services</a></li>
+                        <li><a href="#" data-page="blog">Blog</a></li>
+                        <li><a href="#" data-page="contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#" data-page="services">Interior Design</a></li>
+                        <li><a href="#" data-page="services">Home Staging</a></li>
+                        <li><a href="#" data-page="services">Design Consultation</a></li>
+                        <li><a href="#" data-page="services">Virtual Design</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#" data-page="privacy">Privacy Policy</a></li>
+                        <li><a href="#" data-page="terms">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 TheEssentialHome. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // DOM Elements
+        const pages = document.querySelectorAll('.page');
+        const navLinks = document.querySelectorAll('nav a, .footer-col a');
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainNav = document.getElementById('mainNav');
+        const cookiePopup = document.getElementById('cookiePopup');
+        const acceptCookies = document.getElementById('acceptCookies');
+        const declineCookies = document.getElementById('declineCookies');
+        const newsletterForm = document.getElementById('newsletterForm');
+        const contactForm = document.getElementById('contactForm');
+
+        // Show specific page and hide others
+        function showPage(pageId) {
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+            document.getElementById(pageId).classList.add('active');
+            
+            // Close mobile menu if open
+            mainNav.classList.remove('active');
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        // Navigation event listeners
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const pageId = link.getAttribute('data-page');
+                if (pageId) {
+                    showPage(pageId);
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        mobileMenuBtn.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+        });
+
+        // Cookie popup functionality
+        function checkCookieConsent() {
+            if (!localStorage.getItem('cookiesAccepted')) {
+                setTimeout(() => {
+                    cookiePopup.classList.add('active');
+                }, 2000);
+            }
+        }
+
+        acceptCookies.addEventListener('click', () => {
+            localStorage.setItem('cookiesAccepted', 'true');
+            cookiePopup.classList.remove('active');
+        });
+
+        declineCookies.addEventListener('click', () => {
+            localStorage.setItem('cookiesAccepted', 'false');
+            cookiePopup.classList.remove('active');
+        });
+
+        // Form submissions
+        newsletterForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for subscribing to our newsletter!');
+            newsletterForm.reset();
+        });
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            contactForm.reset();
+        });
+
+        // Scroll animations
+        function handleScrollAnimations() {
+            const elements = document.querySelectorAll('.feature-card, .service-card, .blog-card');
+            
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        }
+
+        // Initialize elements for scroll animation
+        document.querySelectorAll('.feature-card, .service-card, .blog-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        });
+
+        // Event listeners
+        window.addEventListener('scroll', handleScrollAnimations);
+        window.addEventListener('load', () => {
+            checkCookieConsent();
+            handleScrollAnimations();
+        });
+
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set home page as active by default
+            showPage('home');
+        });
+    </script>
+</body>
+</html>
